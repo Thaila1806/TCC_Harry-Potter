@@ -1,0 +1,54 @@
+/* Base CSS: variáveis, reset e regras globais */
+:root {
+    --cor-primaria: #171717;
+    --cor-secundaria: #500703;
+    --cor-terciaria: #200000;
+    --cor-texto: #FFFFFF;
+    --fonte-titulo: 'Headland One', serif;
+    --fonte-secundaria: 'Hanuman', sans-serif;
+}
+
+/* Reset / base */
+* {
+    margin:0.2em;
+    padding:0;
+    box-sizing: border-box;
+
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    background-color: var(--cor-primaria);
+    color: var(--cor-texto);
+    font-family:  Headland One, sans-serif; /* base fallback */
+   }
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: flex;
+}
+
+/* Container helpers (opcionais) */
+.container {
+    width: 100%;
+    max-width:none;
+    margin:auto;
+}
+
+/* Botão base reutilizável */
+.btn{
+    display: inline-block;
+    background-color: #2b31ddd2;
+    color: #FFFFFF;
+    border: 2px solid rgba(173,172,172,0.6);
+    border-radius: 100px;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-family: var(--fonte-secundaria);
+    transition: 0.3s ease;
+}
+

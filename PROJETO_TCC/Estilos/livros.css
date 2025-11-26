@@ -1,0 +1,104 @@
+:root{
+    --cor-primaria: #171717;
+    --fonte-titulo: 'Headland One', serif;
+    --fonte-secundaria: 'Hanuman', sans-serif;
+    --cor-texto: #FFFFFF;
+    --cor-hover: rgba(255, 255, 255, 0.9);
+}
+
+body{
+    background-color: var(--cor-primaria);
+    color: var(--cor-texto);
+    font-family: var(--fonte-secundaria);
+    margin: 0;
+    padding: 0;
+}
+
+body img{
+    width: 100%;
+    height: auto;
+}
+
+/* titulo "HARRY POTTER"*/
+
+h1{
+    margin: 50px 0;
+    text-align: center;
+    color: var(--cor-texto);
+    font-family: var(--fonte-titulo);
+}
+
+.todos-os-livros, .todos, .animais, .bibliotecas{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+/* Cartão do livro */
+.livros, .livro, .livrus, .biblioteca{
+    width: 240px;
+    text-align: center;
+    position: relative;
+    cursor: pointer;
+}
+
+.livro-card{
+    position: relative;
+    border-radius: 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Imagem */
+.livro-card img{
+    width: 100%;
+    display: block;
+    border-radius: 15px;
+}
+
+/* Efeito de zoom */
+.livro-card:hover{
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(255, 255, 255, 0.3);
+}
+
+/* Resumo aparece por cima da imagem */
+.resumo{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(23, 23, 23, 0.95);
+    color: #fff;
+    padding: 15px;
+    font-size: 14px;
+    line-height: 1.4;
+    opacity: 0;
+    transform: translateY(100%);
+    transition: all 0.4s ease-in-out;
+    border-radius: 0 0 15px 15px;
+    pointer-events: none; /* evita que atrapalhe hover */
+    z-index: 2; /* fica acima da imagem */
+}
+
+/* Mostra o resumo */
+.livro-card:hover .resumo{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* Pequenos ajustes de texto */
+p{
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+/* Títulos de seções */
+.texto, .text{
+    font-size: 30px;
+    color: var(--cor-texto);
+    margin: 100px 0 50px 0;
+    text-align: center;
+}

@@ -1,0 +1,244 @@
+
+:root{
+  --cor-primaria:#171717;
+  --cor-secundaria:#020327;
+  --cor-texto:#FFFFFF;
+  --fonte-titulo:HeadlandOne, serif;
+  --fonte-secundaria:Hanuman regular, sans-serif;
+}
+
+body{
+  background-color: var(--cor-primaria);
+  margin:0;
+  padding: 0;
+}
+
+body img{
+  width: 100%;
+  height: auto; /* Corrigido para evitar distorção da imagem */
+}
+
+
+body h1{
+  text-align: center;
+  color: var(--cor-texto);
+  font-family: var(--fonte-titulo);
+  margin: 50px;
+  font-size: 1.5em;
+}
+
+.botoes{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 2em;
+  transform: translateY(-5px);
+  flex-wrap: wrap; /* Permite que os botões se ajustem em linhas */
+  text-align: center;
+}
+
+
+.botoes img {
+  width: 140px;
+  height: 140px;
+  object-fit: contain;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  border-radius: 15px; 
+}
+
+/* Efeito hover */
+.botoes img:hover {
+  transform: scale(1.15) translateY(-15px) rotate(-2deg); /* aumenta, salta e gira levemente */
+  box-shadow: 0 15px 25px rgba(255, 255, 255, 0.4); /* sombra mais evidente */
+}
+
+@keyframes pulo {
+  0% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-15px) scale(1.15); }
+  100% { transform: translateY(0) scale(1); }
+}
+
+.botoes img:hover {
+  animation: pulo 0.4s ease forwards;
+  box-shadow: 0 15px 25px rgba(255, 255, 255, 0.4);
+}
+
+
+/*botões das casas*/
+
+.casa {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Cores de fundo */
+
+.gryffindor { background-color: #740001; }
+.slytherin { background-color: #1A472A; }
+.hufflepuff { background-color: #FFDB00; }
+.ravenclaw { background-color: #0E1A40; }
+
+/*tamanho das imagens de cada casa*/
+.casa img {
+  width: 140px;
+  height: 140px;
+  object-fit: contain;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efeito de pulo + sombra colorida de cada casa */
+.gryffindor:hover {
+  transform: scale(1.15) translateY(-15px);
+  box-shadow: 0 15px 25px rgba(255, 0, 0, 0.6); /* vermelho */
+}
+
+.slytherin:hover {
+  transform: scale(1.15) translateY(-15px);
+  box-shadow: 0 15px 25px rgba(0, 255, 0, 0.6); /* verde */
+}
+
+.hufflepuff:hover {
+  transform: scale(1.15) translateY(-15px);
+  box-shadow: 0 15px 25px rgba(255, 223, 0, 0.6); /* amarelo */
+}
+
+.ravenclaw:hover {
+  transform: scale(1.15) translateY(-15px);
+  box-shadow: 0 15px 25px rgba(0, 0, 255, 0.6); /* azul */
+}
+
+/*botão para games, filmes e livros*/
+
+.botão{ display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 2em;
+  transform: translateY(-5px);
+  flex-wrap: wrap; 
+  margin: 60px;
+  text-align: center;
+}
+
+
+/* Efeito de pulo para livros, filmes e games */
+.botão img {
+  width: 140px;
+  height: 140px;
+  object-fit: contain;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  border-radius: 60px;
+}
+
+.botão img:hover {
+  animation: pulo 0.4s ease forwards; /* mesma animação que as casas */
+  box-shadow: 0 15px 25px rgba(10, 0, 0, 0.712); /* sombra branca */
+}
+
+header{
+  background-color: var(--cor-secundaria);
+  padding: 0.2em;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+header img{
+  width: 190px;
+  height: 100px;
+}
+
+/*botão de compra*/
+
+.botao-link{
+  
+ position: absolute;
+  right: 20px;  /* Afasta da borda direita */
+  background-color: #06095cd2;
+  color: #FFFFFF;
+  border: 2px solid #181fdb94;
+  border-radius: 100px;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-family: var(--fonte-secundaria);
+  transition: 0.3s ease;
+}
+
+/* Efeito de salto suave */
+.botao-link:hover {
+  animation: bounce 0.4s ease;
+  box-shadow: 0px 6px 12px rgb(98, 72, 248);
+}
+
+.rodape{
+ text-align: center;
+}
+@media (max-width: 1200px) {
+  /* Para telas grandes de desktops */
+  body h1 {
+    font-size: 2em; /* Aumentar o tamanho do título */
+  }
+
+  .botoes img {
+    width: 120px;
+    height: 120px;
+  }
+}
+
+@media (max-width: 992px) {
+  /* Para telas médias (tablets e laptops menores) */
+  body h1 {
+    font-size: 1.8em;
+  }
+
+  .botoes img {
+    width: 100px;
+    height: 100px;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Para telas menores, como tablets e smartphones */
+  body h1 {
+    font-size: 1.6em;
+    margin: 30px;
+  }
+
+  .botoes img {
+    width: 90px;
+    height: 90px;
+  }
+
+  header img {
+    width: 150px;
+    height: 80px;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Para dispositivos móveis em modo retrato */
+  body h1 {
+    font-size: 1.4em;
+    margin: 20px;
+  }
+
+  .botoes img {
+    width: 80px;
+    height: 80px;
+  }
+
+  header img {
+    width: 130px;
+    height: 70px;
+  }
+}
+

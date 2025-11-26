@@ -1,0 +1,184 @@
+:root{
+    --cor-primaria:#171717;
+    --fonte-titulo:HeadlandOne, serif;
+    --fonte-secundaria:Hanuman regular, sans-serif;
+    --cor-texto:#FFFFFF;
+}
+
+body{
+    background-color:var(--cor-primaria);
+    color: var(--cor-texto);
+}
+
+body img{
+    width:100%;
+    height:100%;
+}
+
+body h1{
+    color: var(--cor-texto);
+    font-family: var(--fonte-titulo);
+    font-size:30px;
+    text-align:center;
+}
+
+.todos{
+    display: flex;
+}
+
+.filmes{
+    width: 270px;
+    margin-left:1px;
+    height:auto;
+    text-align: center;
+    font-family: var(--fonte-secundaria);
+    border-radius: 10px; 
+    align-items: center;
+
+}
+
+body h2{
+    text-align: center;
+    font-size:20px;
+    margin-top:-20px;
+}
+
+.todos-filmes{
+    display: flex;
+}
+
+.filme{
+     width: 270px;
+    height:auto;
+    text-align: center;
+    font-family: var(--fonte-secundaria);
+    margin-left:135px;
+    margin-top:100px;
+    align-items: center;
+}
+
+.text{
+    margin-top: 150px;
+}
+
+
+.animais{
+    display: flex;
+}
+
+.filmess{
+    width: 270px;
+    height:auto;
+    text-align: center;
+    font-family: var(--fonte-secundaria);
+    margin-left:130px;
+    margin-top:50px;
+    align-items: center;
+}
+
+.botao-link {
+  right: 20px;
+  background-color: #700404d2;
+  color: #FFFFFF;
+  border: 2px solid #d4110a94;
+  border-radius: 100px;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-family: var(--fonte-secundaria);
+  transition: all 0.3s ease;
+  display: inline-block;
+  margin-top:5px;
+  align-items:center;
+}
+
+/* Efeito de salto suave */
+.botao-link:hover {
+  animation: bounce 0.4s ease;
+  box-shadow: 0px 6px 12px rgba(201, 29, 7, 0.4);
+}
+
+/* Animação de pulo leve */
+@keyframes bounce {
+  0%   { transform: translateY(0); }
+  30%  { transform: translateY(-4px) scale(1.03); } /* menor salto */
+  50%  { transform: translateY(0); }
+  70%  { transform: translateY(-2px); }
+  100% { transform: translateY(0); }
+}
+
+/* Centraliza o conteúdo dentro de cada card */
+.filmes,
+.filme,
+.filmess {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* centraliza horizontalmente */
+  justify-content: center;
+  text-align: center;
+}
+
+/* Garante que o botão fique bem centralizado */
+.botao-link {
+  display: inline-block;
+  margin: 10px auto 0 auto; /* centraliza e dá espaçamento em cima */
+}
+
+
+
+/* Responsividade */
+@media (max-width: 1024px) {
+  .todos,
+  .todos-filmes,
+  .animais {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .filme,
+  .filmes,
+  .filmess {
+    margin: 20px auto;
+  }
+}
+
+@media (max-width: 768px) {
+  body h1 {
+    font-size: 24px;
+  }
+
+  body h2 {
+    font-size: 18px;
+  }
+
+  .filme,
+  .filmes,
+  .filmess {
+    width: 90%;
+    max-width: 320px;
+    margin: 15px auto;
+  }
+
+  .todos,
+  .todos-filmes,
+  .animais {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 480px) {
+  body h1 {
+    font-size: 20px;
+  }
+
+  body h2 {
+    font-size: 16px;
+  }
+
+  .filme,
+  .filmes,
+  .filmess {
+    width: 95%;
+    margin: 10px auto;
+  }
+}

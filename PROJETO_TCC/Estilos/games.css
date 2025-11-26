@@ -1,0 +1,169 @@
+:root{
+     --cor-primaria:#171717;
+    --fonte-titulo:HeadlandOne, serif;
+    --fonte-secundaria:Hanuman regular, sans-serif;
+    --cor-texto:#FFFFFF;
+}
+
+body{
+    background-color: var(--cor-primaria);
+    color: var(--cor-texto);
+}
+
+body img{
+    width:100%;
+    height:100%;
+}
+
+.todos{
+    display: flex;
+}
+
+.jogos{
+     width: 270px;
+    margin-left:50px;
+    height:auto;
+    text-align: center;
+    font-family: var(--fonte-secundaria);
+    margin-top:60px;
+    align-items: center;
+}
+
+.jogos img{
+     border-radius:5px;
+}
+
+
+.jogo{
+    width: 270px;
+    margin-left:550px;
+    height:auto;
+    text-align: center;
+    font-family: var(--fonte-secundaria);
+    margin-top:170px;
+    align-items: center;
+}   
+
+.jogo img{
+    border-radius:5px;
+}
+
+/* Container principal dos jogos */
+.todos {
+  display: flex;
+  flex-wrap: wrap;              /* permite que os cards quebrem linha */
+  justify-content: center;      /* centraliza todos no meio da tela */
+  align-items: flex-start;
+  gap:10px;                    /* espaçamento entre os cards */
+  margin-top:30px;
+}
+
+/* Cada card individual */
+.jogos {
+  width: 200px;
+  height: auto;
+  text-align: center;
+  font-family: var(--fonte-secundaria);
+  align-items: center;
+  margin-right:20px;
+}
+
+/* Cada card de jogo */
+.jogos, .jogo {
+  display: flex;
+  flex-direction: column;   /* empilha imagem, texto e botão */
+  align-items: center;      /* centraliza horizontalmente tudo dentro do card */
+  justify-content: center;
+  text-align: center;
+}
+
+/* Botão centralizado e com efeito */
+.botao-link {
+  background-color: #700404d2;
+  color: #FFFFFF;
+  border: 2px solid #d4110a94;
+  border-radius: 100px;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-family: var(--fonte-secundaria);
+  transition: all 0.3s ease;
+  margin-top:4px;
+  text-align: center;
+}
+
+/* Efeito de pulo */
+.botao-link:hover {
+  animation: bounce 0.4s ease;
+  box-shadow: 0px 6px 12px rgba(201, 29, 7, 0.4);
+}
+
+/* Animação */
+@keyframes bounce {
+  0%   { transform: translateY(0); }
+  30%  { transform: translateY(-4px) scale(1.03); }
+  50%  { transform: translateY(0); }
+  70%  { transform: translateY(-2px); }
+  100% { transform: translateY(0); }
+}
+
+
+/* Responsividade */
+@media (max-width: 1200px) {
+  .todos,
+  .um-jogo {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .jogos,
+  .jogo {
+    margin: 30px auto;
+  }
+}
+
+@media (max-width: 992px) {
+  .jogos,
+  .jogo {
+    width: 80%;
+    max-width: 350px;
+    margin: 20px auto;
+  }
+
+  .botao-link,
+  .botao-link-2,
+  .botao-link-3,
+  .botao-link-4,
+  .botao-link-5 {
+    position: relative;
+    margin: 15px auto;
+    display: inline-block;
+  }
+
+  .todos,
+  .um-jogo {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 600px) {
+  body img {
+    width: 100%;
+    height: auto;
+  }
+
+  .jogos,
+  .jogo {
+    width: 95%;
+    margin: 15px auto;
+  }
+
+  .botao-link,
+  .botao-link-2,
+  .botao-link-3,
+  .botao-link-4,
+  .botao-link-5 {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+}
